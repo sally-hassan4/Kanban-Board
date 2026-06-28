@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@font-face {
+  font-family: "Inter";
+  src: url('/fonts/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@layer base {
+  body {
+    font-family: "Inter", sans-serif;
+  }
+}
